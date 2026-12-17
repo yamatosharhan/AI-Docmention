@@ -1,0 +1,8 @@
+{
+  "name": "AI-docmention-Studio",
+  "description": "Enterprise-grade unified AI document and presentation studio with ONLYOFFICE compatibility, incremental streaming generation, and stateful multi-provider failover routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
